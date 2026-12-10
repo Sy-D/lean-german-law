@@ -1,0 +1,349 @@
+{
+  "statute": "GKG",
+  "source_url": "https://www.gesetze-im-internet.de/gkg_2004/xml.zip",
+  "http_last_modified": "Thu, 08 Oct 2026 19:55:08 GMT",
+  "fetched_at_utc": "2026-12-10T08:52:58.747641+00:00",
+  "xml_filename": "BJNR071810004.xml",
+  "xml_sha256": "06c73578bbf30cc2fc608efd70d88b153eec36f9a3c4d8b1a9920ba3d1f22658",
+  "sec34_text": "(1) Wenn sich die Gebühren nach dem Streitwert richten, beträgt bei einem Streitwert bis 500 Euro die Gebühr 40 Euro. Die Gebühr erhöht sich bei einem Streitwert bis ... Eurofür jeden angefangenen Betrag von weiteren ... Euroum ... Euro 2 000 500 21,00 10 000 1 000 22,50 25 000 3 000 30,50 50 000 5 000 40,50200 00015 000140,00500 00030 000210,00 über 500 000 50 000 210,00Eine Gebührentabelle für Streitwerte bis 500 000 Euro ist diesem Gesetz als Anlage 2 beigefügt.(2) Der Mindestbetrag einer Gebühr ist 15 Euro. Gebühren werden auf den nächstliegenden Cent auf- oder abgerundet; 0,5 Cent werden aufgerundet.",
+  "sec71_text": "(1) In Rechtsstreitigkeiten, die vor dem Inkrafttreten einer Gesetzesänderung anhängig geworden sind, werden die Kosten nach bisherigem Recht erhoben. Dies gilt nicht im Verfahren über ein Rechtsmittel, das nach dem Inkrafttreten einer Gesetzesänderung eingelegt worden ist. Die Sätze 1 und 2 gelten auch, wenn Vorschriften geändert werden, auf die dieses Gesetz verweist.(2) In Strafsachen, in gerichtlichen Verfahren nach dem Gesetz über Ordnungswidrigkeiten und nach dem Strafvollzugsgesetz, auch in Verbindung mit § 92 des Jugendgerichtsgesetzes, werden die Kosten nach dem bisherigen Recht erhoben, wenn die über die Kosten ergehende Entscheidung vor dem Inkrafttreten einer Gesetzesänderung rechtskräftig geworden ist.(3) In Insolvenzverfahren, Verteilungsverfahren nach der Schifffahrtsrechtlichen Verteilungsordnung und Verfahren der Zwangsversteigerung und Zwangsverwaltung gilt das bisherige Recht für Kosten, die vor dem Inkrafttreten einer Gesetzesänderung fällig geworden sind.",
+  "anlage2_row_count": 42,
+  "anlage2_rows": [
+    {
+      "streitwert_bis_euro": 500,
+      "gebuehr_cent": 4000,
+      "raw": [
+        "500",
+        "40,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 1000,
+      "gebuehr_cent": 6100,
+      "raw": [
+        "1 000",
+        "61,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 1500,
+      "gebuehr_cent": 8200,
+      "raw": [
+        "1 500",
+        "82,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 2000,
+      "gebuehr_cent": 10300,
+      "raw": [
+        "2 000",
+        "103,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 3000,
+      "gebuehr_cent": 12550,
+      "raw": [
+        "3 000",
+        "125,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 4000,
+      "gebuehr_cent": 14800,
+      "raw": [
+        "4 000",
+        "148,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 5000,
+      "gebuehr_cent": 17050,
+      "raw": [
+        "5 000",
+        "170,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 6000,
+      "gebuehr_cent": 19300,
+      "raw": [
+        "6 000",
+        "193,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 7000,
+      "gebuehr_cent": 21550,
+      "raw": [
+        "7 000",
+        "215,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 8000,
+      "gebuehr_cent": 23800,
+      "raw": [
+        "8 000",
+        "238,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 9000,
+      "gebuehr_cent": 26050,
+      "raw": [
+        "9 000",
+        "260,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 10000,
+      "gebuehr_cent": 28300,
+      "raw": [
+        "10 000",
+        "283,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 13000,
+      "gebuehr_cent": 31350,
+      "raw": [
+        "13 000",
+        "313,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 16000,
+      "gebuehr_cent": 34400,
+      "raw": [
+        "16 000",
+        "344,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 19000,
+      "gebuehr_cent": 37450,
+      "raw": [
+        "19 000",
+        "374,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 22000,
+      "gebuehr_cent": 40500,
+      "raw": [
+        "22 000",
+        "405,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 25000,
+      "gebuehr_cent": 43550,
+      "raw": [
+        "25 000",
+        "435,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 30000,
+      "gebuehr_cent": 47600,
+      "raw": [
+        "30 000",
+        "476,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 35000,
+      "gebuehr_cent": 51650,
+      "raw": [
+        "35 000",
+        "516,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 40000,
+      "gebuehr_cent": 55700,
+      "raw": [
+        "40 000",
+        "557,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 45000,
+      "gebuehr_cent": 59750,
+      "raw": [
+        "45 000",
+        "597,50"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 50000,
+      "gebuehr_cent": 63800,
+      "raw": [
+        "50 000",
+        "638,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 65000,
+      "gebuehr_cent": 77800,
+      "raw": [
+        "65 000",
+        "778,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 80000,
+      "gebuehr_cent": 91800,
+      "raw": [
+        "80 000",
+        "918,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 95000,
+      "gebuehr_cent": 105800,
+      "raw": [
+        "95 000",
+        "1 058,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 110000,
+      "gebuehr_cent": 119800,
+      "raw": [
+        "110 000",
+        "1 198,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 125000,
+      "gebuehr_cent": 133800,
+      "raw": [
+        "125 000",
+        "1 338,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 140000,
+      "gebuehr_cent": 147800,
+      "raw": [
+        "140 000",
+        "1 478,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 155000,
+      "gebuehr_cent": 161800,
+      "raw": [
+        "155 000",
+        "1 618,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 170000,
+      "gebuehr_cent": 175800,
+      "raw": [
+        "170 000",
+        "1 758,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 185000,
+      "gebuehr_cent": 189800,
+      "raw": [
+        "185 000",
+        "1 898,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 200000,
+      "gebuehr_cent": 203800,
+      "raw": [
+        "200 000",
+        "2 038,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 230000,
+      "gebuehr_cent": 224800,
+      "raw": [
+        "230 000",
+        "2 248,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 260000,
+      "gebuehr_cent": 245800,
+      "raw": [
+        "260 000",
+        "2 458,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 290000,
+      "gebuehr_cent": 266800,
+      "raw": [
+        "290 000",
+        "2 668,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 320000,
+      "gebuehr_cent": 287800,
+      "raw": [
+        "320 000",
+        "2 878,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 350000,
+      "gebuehr_cent": 308800,
+      "raw": [
+        "350 000",
+        "3 088,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 380000,
+      "gebuehr_cent": 329800,
+      "raw": [
+        "380 000",
+        "3 298,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 410000,
+      "gebuehr_cent": 350800,
+      "raw": [
+        "410 000",
+        "3 508,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 440000,
+      "gebuehr_cent": 371800,
+      "raw": [
+        "440 000",
+        "3 718,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 470000,
+      "gebuehr_cent": 392800,
+      "raw": [
+        "470 000",
+        "3 928,00"
+      ]
+    },
+    {
+      "streitwert_bis_euro": 500000,
+      "gebuehr_cent": 413800,
+      "raw": [
+        "500 000",
+        "4 138,00"
+      ]
+    }
+  ]
+}

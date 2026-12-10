@@ -1,0 +1,10 @@
+name = "GermanLaw"
+version = "0.1.0"
+defaultTargets = ["GermanLaw", "germanlaw_eval"]
+
+[[lean_lib]]
+name = "GermanLaw"
+
+[[lean_exe]]
+name = "germanlaw_eval"
+root = "Main"

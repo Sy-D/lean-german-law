@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+lean/.lake/
+.DS_Store
+
+# Local email drafts (never commit)
+reports/meldungen_entwurf.md
+
+# Large downloaded bulk datasets (reproducible via scripts)
+data/snapshots/live_audit/
+data/germany_law_flags/

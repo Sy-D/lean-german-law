@@ -1,0 +1,642 @@
+{
+  "generated_at_utc": "2026-12-10T02:24:37.021060+00:00",
+  "total_checked": 18,
+  "live_confirmed_count": 8,
+  "status_breakdown": {
+    "LIVE_CONFIRMED_ABSATZ_MISSING": 1,
+    "LIVE_CONFIRMED_TARGET_MISSING": 3,
+    "LIVE_CONFIRMED_TARGET_REPEALED": 4,
+    "TARGET_EXISTS_IN_LIVE_XML": 10
+  },
+  "confirmed_candidates": [
+    {
+      "slug": "awaffv",
+      "statute_title": "Allgemeine Waffengesetz-Verordnung",
+      "source_url": "https://www.gesetze-im-internet.de/awaffv/xml.zip",
+      "http_last_modified": "Mon, 21 Jul 2025 20:00:02 GMT",
+      "xml_sha256": "292f3c24a478c77d556a5cf1be1a0393993efe6fdf1bb54d02883a107ac6563c",
+      "category": "Dead fines",
+      "flag_path": "awaffv/0034.md",
+      "flag_reference": "11. entgegen § 12 Abs. 2 Satz 2 eine Schießstätte betreibt oder benutzt,",
+      "source_paragraph": "§ 34",
+      "target_paragraph": "§ 12 Abs. 2",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "t beaufsichtigt,9.entgegen § 11 Abs. 1 Satz 2 das Schießen oder den Aufenthalt in der Schießstätte nicht untersagt,10.entgegen § 11 Abs. 2 eine Anordnung nicht befolgt,11.entgegen § 12 Abs. 2 Satz 2 eine Schießstätte betreibt oder benutzt,12.entgegen § 13 Absatz 2 eine Waffe oder Munition nicht richtig aufbewahrt,13.entgegen § 13 Absatz 4 Satz 1 oder 2 eine Waffe oder Munition aufbewahrt,14.entgegen § 17a Absatz 1 oder § 24 Absatz 3 eine do",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "eigv",
+      "statute_title": "Verordnung über die Erteilung von Inbetriebnahmegenehmigungen für das Eisenbahnsystem",
+      "source_url": "https://www.gesetze-im-internet.de/eigv/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 15:54:17 GMT",
+      "xml_sha256": "a6cc40f7278c757d0ed9bc5deaeaf5e27cba53e7c1a1d2502536bad766c327b2",
+      "category": "Dead fines",
+      "flag_path": "eigv/0041.md",
+      "flag_reference": "5. entgegen § 38 Absatz 3 Satz 1 eine Änderung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einträgt.",
+      "source_paragraph": "§ 41",
+      "target_paragraph": "§ 38 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aushändigt,4.entgegen § 32 Absatz 2 Satz 1 eine Aufzeichnung nicht oder nicht richtig führt oder5.entgegen § 38 Absatz 3 Satz 1 eine Änderung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einträgt.",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "verstromg_3",
+      "statute_title": "Gesetz über die weitere Sicherung des Einsatzes von Gemeinschaftskohle in der Elektrizitätswirtschaft",
+      "source_url": "https://www.gesetze-im-internet.de/verstromg_3/xml.zip",
+      "http_last_modified": "Thu, 10 Apr 2025 20:25:27 GMT",
+      "xml_sha256": "4b9ddf5f676e185e073339c88cd9381b1fe936b329a85df9ee6fb911f58984c7",
+      "category": "Dead fines",
+      "flag_path": "verstromg_3/0013.md",
+      "flag_reference": "6. die Zuschüsse nach § 16 Abs. 2 festzusetzen.",
+      "source_paragraph": "§ 13",
+      "target_paragraph": "§ 16 Abs. 2",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": " § 8 Abs. 3 von den Unternehmen ermittelten Ausgleichsabgabe nachzuprüfen, 4.den Prozentsatz nach § 8 Abs. 3a Satz 3 oder Abs. 4 festzusetzen, 5.(weggefallen) 6.die Zuschüsse nach § 16 Abs. 2 festzusetzen. (2) Die Betreiber von Kraftwerken haben binnen zwei Monaten nach Inkrafttreten des Gesetzes dem Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) schriftlich zu melden, 1.über welche zum Einsatz von Steinkohle geeigneten Kraftwerke ein",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": "-"
+      }
+    },
+    {
+      "slug": "energiestv",
+      "statute_title": "Verordnung zur Durchführung des Energiesteuergesetzes",
+      "source_url": "https://www.gesetze-im-internet.de/energiestv/xml.zip",
+      "http_last_modified": "Tue, 06 Oct 2026 19:55:10 GMT",
+      "xml_sha256": "7a3ceb0321cc9d60698f87bb46691bbc5f475528c65dcaf22b8cf312bf21e2f7",
+      "category": "Fines citing a missing provision",
+      "flag_path": "energiestv/0111.md",
+      "flag_reference": "§ 101 Absatz 4 (section repealed)",
+      "source_paragraph": "§ 111",
+      "target_paragraph": "§ 101 Abs. 4",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "z 1 oder Satz 3, § 67 Abs. 2 Satz 1 oder Satz 3, § 75 Abs. 2 Satz 1 oder Satz 3, § 79 Abs. 2 Satz 1, § 85 Abs. 2 Satz 1 oder Satz 3, § 100a Absatz 4 Satz 1, auch in Verbindung mit § 101 Absatz 4, oder § 106 Satz 1 eine Aufzeichnung nicht, nicht richtig oder nicht vollständig führt,3.entgegen § 15 Abs. 2 Satz 1, auch in Verbindung mit § 109 Abs. 5 Satz 2, § 19 Abs. 2 Satz 1, auch in Verbindung mit § 22, § 38 Absatz 7 Satz 1, § 38a Absatz 7 Sa",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0089a.md",
+      "flag_reference": "§ 22a Absatz 1 (section missing)",
+      "source_paragraph": "§ 89a",
+      "target_paragraph": "§ 22a Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": "e Umwelt in den Fällen des § 330a Absatz 1 bis 3,6.Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 und 2 und § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, und nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,7.Straftaten nach § 51 Absatz 1 bis 3 und § 52 Absatz 1, 3, 5 und 6 des Waffengesetzes,8.Straftaten nach § 310 Absatz 1 und 2 und § 328 Absatz 1 und 2,9.die Androhung, eine in den Nummern 1 bis 8",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0129a.md",
+      "flag_reference": "§ 22a Absatz 1 (section missing)",
+      "source_paragraph": "§ 129a",
+      "target_paragraph": "§ 22a Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": " die Umwelt in den Fällen des § 330a Abs. 1 bis 3,4.Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 oder 2, § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, oder nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,5.Straftaten nach § 51 Absatz 1 bis 3 oder § 52 Absatz 1, 3, 5 oder 6 des Waffengesetzes oder6.Straftaten nach § 310 Absatz 1 oder 2 oder § 328 Absatz 1 oder 2zu begehen, oder wer sich an einer s",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0176e.md",
+      "flag_reference": "§ 176 Absatz 3 (paragraph missing (has 1,2))",
+      "source_paragraph": "§ 176e",
+      "target_paragraph": "§ 176 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "(1) Wer einen Inhalt (§ 11 Absatz 3) verbreitet oder der Öffentlichkeit zugänglich macht, der geeignet ist, als Anleitung zu einer in den §§ 176 bis 176d genannten rechtswidrigen Tat zu dienen, und der dazu bestimmt ist, die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begehen, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.(2) Ebenso wird bestraft, wer ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Sexueller Missbrauch von Kindern",
+        "absaetze": [
+          "1",
+          "2"
+        ],
+        "text_preview": "(1) Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer 1.sexuelle Handlungen an einer Person unter vierzehn Jahren (Kind) vornimmt oder an sich von dem Kind vornehmen lässt,2.ein Kind dazu bestimmt, dass es sexuelle Handlungen an einer dritten Person vornimmt oder von einer dritten Person an sich vornehmen lässt,3.ein Kind für eine Tat nach Nummer 1 oder Nummer 2 anbietet oder nachzuwei"
+      }
+    },
+    {
+      "slug": "awg_2013",
+      "statute_title": "Außenwirtschaftsgesetz",
+      "source_url": "https://www.gesetze-im-internet.de/awg_2013/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 15:54:52 GMT",
+      "xml_sha256": "351949f748baf3b81e39975f4e30573ad1c3ef84108cf1f9c364529517e65833",
+      "category": "Fines citing a missing provision",
+      "flag_path": "awg_2013/0018.md",
+      "flag_reference": "§ 46 Absatz 1 (section missing)",
+      "source_paragraph": "§ 18",
+      "target_paragraph": "§ 46 Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": "annte Güter ausführt,2.entgegen § 9 Absatz 2 Satz 3 dort genannte Güter ausführt,3.ohne Genehmigung nach § 11 Absatz 1 Satz 1 dort genannte Güter verbringt,4.ohne Genehmigung nach § 46 Absatz 1, auch in Verbindung mit § 47 Absatz 1, oder ohne Genehmigung nach § 47 Absatz 2 ein Handels- und Vermittlungsgeschäft vornimmt,5.entgegen § 47 Absatz 3 Satz 3 ein Handels- und Vermittlungsgeschäft vornimmt,6.ohne Genehmigung nach § 49 Absatz 1, § 50 ",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    }
+  ],
+  "all_checked": [
+    {
+      "slug": "awaffv",
+      "statute_title": "Allgemeine Waffengesetz-Verordnung",
+      "source_url": "https://www.gesetze-im-internet.de/awaffv/xml.zip",
+      "http_last_modified": "Mon, 21 Jul 2025 20:00:02 GMT",
+      "xml_sha256": "292f3c24a478c77d556a5cf1be1a0393993efe6fdf1bb54d02883a107ac6563c",
+      "category": "Dead fines",
+      "flag_path": "awaffv/0034.md",
+      "flag_reference": "11. entgegen § 12 Abs. 2 Satz 2 eine Schießstätte betreibt oder benutzt,",
+      "source_paragraph": "§ 34",
+      "target_paragraph": "§ 12 Abs. 2",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "t beaufsichtigt,9.entgegen § 11 Abs. 1 Satz 2 das Schießen oder den Aufenthalt in der Schießstätte nicht untersagt,10.entgegen § 11 Abs. 2 eine Anordnung nicht befolgt,11.entgegen § 12 Abs. 2 Satz 2 eine Schießstätte betreibt oder benutzt,12.entgegen § 13 Absatz 2 eine Waffe oder Munition nicht richtig aufbewahrt,13.entgegen § 13 Absatz 4 Satz 1 oder 2 eine Waffe oder Munition aufbewahrt,14.entgegen § 17a Absatz 1 oder § 24 Absatz 3 eine do",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "b_rsg_2007",
+      "statute_title": "Börsengesetz",
+      "source_url": "https://www.gesetze-im-internet.de/b_rsg_2007/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:09 GMT",
+      "xml_sha256": "0f04580da25b8e91778e85dc68ad7a75b12fe4fcbda88df80464dfd2979aa7e9",
+      "category": "Dead fines",
+      "flag_path": "b_rsg_2007/0050.md",
+      "flag_reference": "20. entgegen § 26c Absatz 2 Satz 1 kein Market-Making-System einrichtet,",
+      "source_paragraph": "§ 50",
+      "target_paragraph": "§ 26c Abs. 2",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "nordnung der Börsenaufsichtsbehörde nach § 6 Absatz 1 Satz 7 zuwiderhandelt,19.entgegen § 6 Absatz 6 Satz 2 eine Veröffentlichung nicht oder nicht rechtzeitig vornimmt,20.entgegen § 26c Absatz 2 Satz 1 kein Market-Making-System einrichtet,21.als Handelsteilnehmer bei der Teilnahme am Börsenhandel einen Algorithmus im Sinne von § 26d Absatz 2 einsetzt, ohne diesen zuvor auf etwaige marktstörende Auswirkungen getestet zu haben,22.als Börsenträ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Market-Making-Systeme",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "text_preview": "(1) Die Börsenordnung muss Bestimmungen enthalten über die Zulassung von Wertpapierdienstleistungsunternehmen durch die Geschäftsführung, die an der Börse eine Market-Making-Strategie im Sinne des § 80 Absatz 5 des Wertpapierhandelsgesetzes verfolgen.(2) Die Börse trifft geeignete Vorkehrungen, um sicherzustellen, dass eine ausreichende Zahl an Wertpapierdienstleistungsunternehmen als Market Maker"
+      }
+    },
+    {
+      "slug": "eigv",
+      "statute_title": "Verordnung über die Erteilung von Inbetriebnahmegenehmigungen für das Eisenbahnsystem",
+      "source_url": "https://www.gesetze-im-internet.de/eigv/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 15:54:17 GMT",
+      "xml_sha256": "a6cc40f7278c757d0ed9bc5deaeaf5e27cba53e7c1a1d2502536bad766c327b2",
+      "category": "Dead fines",
+      "flag_path": "eigv/0041.md",
+      "flag_reference": "5. entgegen § 38 Absatz 3 Satz 1 eine Änderung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einträgt.",
+      "source_paragraph": "§ 41",
+      "target_paragraph": "§ 38 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aushändigt,4.entgegen § 32 Absatz 2 Satz 1 eine Aufzeichnung nicht oder nicht richtig führt oder5.entgegen § 38 Absatz 3 Satz 1 eine Änderung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einträgt.",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "energiestv",
+      "statute_title": "Verordnung zur Durchführung des Energiesteuergesetzes",
+      "source_url": "https://www.gesetze-im-internet.de/energiestv/xml.zip",
+      "http_last_modified": "Tue, 06 Oct 2026 19:55:10 GMT",
+      "xml_sha256": "7a3ceb0321cc9d60698f87bb46691bbc5f475528c65dcaf22b8cf312bf21e2f7",
+      "category": "Dead fines",
+      "flag_path": "energiestv/0111.md",
+      "flag_reference": "2. entgegen § 7 Abs. 3, auch in Verbindung mit § 8 Abs. 1, § 15 Abs. 2 Satz 3, auch in Verbindung mit § 109 Abs. 5 Satz 2, § 19 Abs. 2 Satz 3, auch in Verbindung mit § 22, § 23 Absatz 3 Satz 1, § 26 Absatz 4 Satz 1 oder Absatz 8 Satz 4, § 27 Absatz 5 Satz 1, § 38 Absatz 7 Satz 1, § 38a Absatz 7 Satz 1, § 48 Abs. 2, § 51 Abs. 2 Satz 1 oder Satz 3, § 64 Abs. 2 Satz 1 oder Satz 3, § 67 Abs. 2 Satz 1 oder Satz 3, § 75 Abs. 2 Satz 1 oder Satz 3, § 79 Abs. 2 Satz 1, § 85 Abs. 2 Satz 1 oder Satz 3, § 1",
+      "source_paragraph": "§ 111",
+      "target_paragraph": "§ 7 Abs. 3",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "nungswidrig im Sinne des § 381 Abs. 1 Nr. 1 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig 1.entgegen § 4 Abs. 3 Satz 1, auch in Verbindung mit § 4 Abs. 4, entgegen § 7 Abs. 1 Satz 3, Abs. 2 Satz 2 oder Abs. 4 Satz 1, jeweils auch in Verbindung mit § 8 Abs. 1, entgegen § 11 Absatz 4, § 15 Abs. 2 Satz 3, Abs. 4 Satz 2, Abs. 8, 9 Satz 1, Abs. 10 oder Abs. 11, jeweils auch in Verbindung mit § 109 Abs. 5 Satz 2, entgegen § 19 Ab",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Pflichten des Inhabers des Kennzeichnungsbetriebs",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "text_preview": "(1) Der Inhaber des Kennzeichnungsbetriebs hat eine ordnungsgemäße Kennzeichnung im Sinne von § 2 Abs. 1 vorzunehmen und zu überwachen. Die in § 2 Abs. 1 genannten Mengen an Kennzeichnungsstoffen dürfen dabei höchstens um 20 Prozent überschritten werden. Er hat dem Hauptzollamt unverzüglich anzuzeigen, wenn der zulässige Höchstgehalt überschritten wird. Das Hauptzollamt kann Ausnahmen von Satz 1 u"
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "Dead fines",
+      "flag_path": "enwg_2005/0095.md",
+      "flag_reference": "c) § 49 Abs. 4 oder § 50,",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 49 Abs. 4",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "ng nacha)§ 17 Abs. 3 Satz 1 oder § 27 Satz 5, soweit die Rechtsverordnung Verpflichtungen zur Mitteilung, Geheimhaltung, Mitwirkung oder Veröffentlichung enthält,b)§ 29 Absatz 3,c)§ 49 Abs. 4 oder § 50,d)§ 50f Absatz 1,e)§ 111f Nummer 1 bis 3, 5 bis 7, 10 oder Nummer 14 Buchstabe b oderf)§ 111f Nummer 8 Buchstabe a oder Buchstabe b, Nummer 9 oder Nummer 13oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhan",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Anforderungen an Energieanlagen; Verordnungsermächtigung; Festlegungskompetenz",
+        "absaetze": [
+          "1",
+          "2",
+          "2a",
+          "2b",
+          "3",
+          "4",
+          "4a",
+          "5",
+          "6",
+          "7"
+        ],
+        "text_preview": "(1) Energieanlagen sind so zu errichten und zu betreiben, dass die technische Sicherheit gewährleistet ist. Dabei sind vorbehaltlich sonstiger Rechtsvorschriften die allgemein anerkannten Regeln der Technik zu beachten.(2) Die Einhaltung der allgemein anerkannten Regeln der Technik wird vermutet, wenn bei Anlagen zur Erzeugung, Fortleitung und Abgabe von 1.Elektrizität die technischen Regeln des V"
+      }
+    },
+    {
+      "slug": "hgb",
+      "statute_title": "Handelsgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/hgb/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:05 GMT",
+      "xml_sha256": "1db4d92cc7dc0a0c2903d0c990f7cf03a6c0928d1b7f71929264bc7bf1720698",
+      "category": "Dead fines",
+      "flag_path": "hgb/0335.md",
+      "flag_reference": "Auf das Verfahren sind die §§ 15 bis 19 Absatz 1 und 3, § 40 Abs. 1, § 388 Abs. 1, § 389 Abs. 3, § 390 Abs. 2 bis 6 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie im Übrigen § 11 Nr. 1 und 2, § 12 Abs. 1 Nr. 1 bis 3, Abs. 2 und 3, §§ 14, 15, 20 Abs. 1 und 3, § 21 Abs. 1, §§ 23 und 26 des Verwaltungsverfahrensgesetzes nach Maßgabe der nachfolgenden Absätze entsprechend anzuwenden. Das Ordnungsgeldverfahren ist ein Justizverwaltu",
+      "source_paragraph": "§ 335",
+      "target_paragraph": "§ 15",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "usgang des Beschwerdeverfahrens. Für die Unterrichtung der Bundesanstalt nach Satz 1 gilt § 24b Absatz 2 des Wertpapierhandelsgesetzes entsprechend.(2) Auf das Verfahren sind die §§ 15 bis 19 Absatz 1 und 3, § 40 Abs. 1, § 388 Abs. 1, § 389 Abs. 3, § 390 Abs. 2 bis 6 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie im Übrigen § 11 Nr. 1 und 2, § 12 Abs. 1 Nr. 1 bis 3, Abs. 2",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "text_preview": "(1) Solange eine in das Handelsregister einzutragende Tatsache nicht eingetragen und bekanntgemacht ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.(2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshand"
+      }
+    },
+    {
+      "slug": "sgb_3",
+      "statute_title": "Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)",
+      "source_url": "https://www.gesetze-im-internet.de/sgb_3/xml.zip",
+      "http_last_modified": "Thu, 01 Oct 2026 19:55:10 GMT",
+      "xml_sha256": "d2b9c815c462ea1ef24326b859d502a39e916b0f76fe6072a680720c68043a1a",
+      "category": "Dead fines",
+      "flag_path": "sgb_3/0404.md",
+      "flag_reference": "4. entgegen § 284 Absatz 1 oder entgegen § 4a Absatz 3 Satz 4 oder Absatz 4, § 6 Absatz 2a, § 7 Absatz 1 Satz 4 erster Halbsatz, § 16a Absatz 3 Satz 1, § 16b Absatz 3 Satz 1, auch in Verbindung mit Absatz 5 Satz 2 oder 3 erster Halbsatz oder Absatz 7 Satz 3, § 16c Absatz 2 Satz 3, § 16d Absatz 1 Satz 4, auch in Verbindung mit Absatz 6 Satz 3, § 16d Absatz 3 Satz 8, Absatz 4 Satz 3 oder Absatz 5 Satz 2, § 16f Absatz 3 Satz 4 oder 5, § 16g Absatz 3a, § 17 Absatz 3 Satz 1, § 20a Absatz 2, § 23 Absa",
+      "source_paragraph": "§ 404",
+      "target_paragraph": "§ 284 Abs. 1",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "ndere Unternehmerin oder einen anderen Unternehmer beauftragt, von dem sie oder er weiß oder fahrlässig nicht weiß, dass diese oder dieser zur Erfüllung dieses Auftrags 1.entgegen § 284 Absatz 1 oder § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes eine Ausländerin oder einen Ausländer beschäftigt oder2.eine Nachunternehmerin oder einen Nachunternehmer einsetzt oder es zulässt, dass eine Nachunternehmerin oder ein Nachunternehmer tätig wi",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Arbeitsgenehmigung-EU für Staatsangehörige der neuen EU-Mitgliedstaaten",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "text_preview": "(1) Soweit nach Maßgabe des Beitrittsvertrages eines Mitgliedstaates zur Europäischen Union abweichende Regelungen als Übergangsregelungen von der Arbeitnehmerfreizügigkeit anzuwenden sind, dürfen Staatsangehörige dieses Mitgliedstaates und ihre freizügigkeitsberechtigten Familienangehörigen eine Beschäftigung nur mit Genehmigung der Bundesagentur ausüben sowie von Arbeitgebern nur beschäftigt wer"
+      }
+    },
+    {
+      "slug": "schsihafv",
+      "statute_title": "Verordnung über die Schutz- und Sicherheitshäfen, die Häfen der Deutschen Marine und der Bundespolizei der Bundesrepublik Deutschland an Seeschifffahrtsstraßen",
+      "source_url": "https://www.gesetze-im-internet.de/schsihafv/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 16:00:19 GMT",
+      "xml_sha256": "87bda449e1e4c3b16ac908492ecd2d91c7cdb57504158d1dcadd064e0811a844",
+      "category": "Dead fines",
+      "flag_path": "schsihafv/0042.md",
+      "flag_reference": "13. entgegen § 12 Absatz 1, § 26 Absatz 3 Satz 1, § 28 Absatz 3 Satz 1 oder § 29 Absatz 3 Satz 2 ein Fahrzeug oder ein Sportboot festmacht,",
+      "source_paragraph": "§ 42",
+      "target_paragraph": "§ 12 Abs. 1",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "nen Liegeplatz wechselt,10.entgegen § 9 Absatz 2 ein Fahrzeug nicht oder nicht rechtzeitig verholt,11.entgegen § 10 Satz 1 ankert,12.entgegen § 11 ein Fahrzeug auflegt,13.entgegen § 12 Absatz 1, § 26 Absatz 3 Satz 1, § 28 Absatz 3 Satz 1 oder § 29 Absatz 3 Satz 2 ein Fahrzeug oder ein Sportboot festmacht,14.entgegen § 13 Absatz 1 die Schiffsschraube in Gang setzt,15.entgegen § 14 Absatz 1 Satz 1 Nummer 1 nicht dafür sorgt, dass kein Gegenst",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Festmachen von Fahrzeugen",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ],
+        "text_preview": "(1) Der Fahrzeugführer darf sein Fahrzeug nur nach Maßgabe der Absätze 2 und 3 festmachen.(2) Ein Fahrzeug muss fest und sicher und so vertäut werden, dass die Befestigungen jederzeit gelöst werden können und das Losmachen anderer Fahrzeuge nicht behindert wird.(3) Bei vorhandenen Landpollern sind diese zu benutzen."
+      }
+    },
+    {
+      "slug": "schsihafv",
+      "statute_title": "Verordnung über die Schutz- und Sicherheitshäfen, die Häfen der Deutschen Marine und der Bundespolizei der Bundesrepublik Deutschland an Seeschifffahrtsstraßen",
+      "source_url": "https://www.gesetze-im-internet.de/schsihafv/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 16:00:19 GMT",
+      "xml_sha256": "87bda449e1e4c3b16ac908492ecd2d91c7cdb57504158d1dcadd064e0811a844",
+      "category": "Dead fines",
+      "flag_path": "schsihafv/0042.md",
+      "flag_reference": "21. entgegen § 18 Satz 1 oder § 27 Absatz 5 lädt, löscht oder eine Person anlandet,",
+      "source_paragraph": "§ 42",
+      "target_paragraph": "§ 18",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "cht rechtzeitig entfernt,19.entgegen § 16 einen dort genannten Gegenstand anbringt oder anbringen lässt,20.entgegen § 17 Absatz 1 einen Landgang nicht richtig betreibt,21.entgegen § 18 Satz 1 oder § 27 Absatz 5 lädt, löscht oder eine Person anlandet,22.entgegen § 19 Absatz 1 eine Anlegebrücke benutzt,23.entgegen § 20 Absatz 1 ein Landfahrzeug abstellt,24.entgegen § 21 ein Rettungsgerät entfernt oder benutzt,25.entgegen § 22 Absatz 2 Satz 1 ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Laden und Löschen",
+        "absaetze": [],
+        "text_preview": "Das Laden und Löschen sowie das Anlanden von Personen im Hafen ist verboten. Satz 1 gilt nicht für die Versorgung der Besatzung eines Fahrzeugs mit Lebensmitteln oder Wasser sowie das Bunkern von Treibstoff nach Maßgabe des § 25, soweit dies für die Weiterfahrt des Fahrzeugs erforderlich ist und die Hafenbehörde zugestimmt hat."
+      }
+    },
+    {
+      "slug": "schsihafv",
+      "statute_title": "Verordnung über die Schutz- und Sicherheitshäfen, die Häfen der Deutschen Marine und der Bundespolizei der Bundesrepublik Deutschland an Seeschifffahrtsstraßen",
+      "source_url": "https://www.gesetze-im-internet.de/schsihafv/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 16:00:19 GMT",
+      "xml_sha256": "87bda449e1e4c3b16ac908492ecd2d91c7cdb57504158d1dcadd064e0811a844",
+      "category": "Dead fines",
+      "flag_path": "schsihafv/0042.md",
+      "flag_reference": "30. entgegen § 24 Absatz 2 Satz 1 eine Flüssiggasanlage nicht, nicht richtig oder nicht rechtzeitig abschaltet oder nicht, nicht richtig oder nicht rechtzeitig sichert,",
+      "source_paragraph": "§ 42",
+      "target_paragraph": "§ 24 Abs. 2",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "h nicht an Bord aufhält,27.entgegen § 23 Absatz 2 lötet, schweißt oder mit einem Schneidbrenner arbeitet,28.entgegen § 23 Absatz 3 einen dort genannten Behälter lagert,29.entgegen § 24 Absatz 1 Satz 2 ein Fahrzeug verholt,30.entgegen § 24 Absatz 2 Satz 1 eine Flüssiggasanlage nicht, nicht richtig oder nicht rechtzeitig abschaltet oder nicht, nicht richtig oder nicht rechtzeitig sichert,31.entgegen § 24 Absatz 3 oder § 27 Absatz 4 ein Fahrze",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Sondervorschriften für Fahrzeuge mit feuergefährlicher Ladung",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ],
+        "text_preview": "(1) Ein Fahrzeug, das mit in § 23 bezeichneten Gütern beladen ist, soll so festgemacht werden, dass der Bug in Richtung zur Ausfahrt liegt. Bei Dunkelheit oder stark unsichtigem Wetter darf der Fahrzeugführer eines Fahrzeugs im Sinne des Satzes 1 dieses nur mit Erlaubnis der Hafenbehörde oder bei Gefahr im Verzuge unter Beachtung der erforderlichen Vorsichtsmaßnahmen verholen.(2) Der Fahrzeugführe"
+      }
+    },
+    {
+      "slug": "sgb_4",
+      "statute_title": "Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845)",
+      "source_url": "https://www.gesetze-im-internet.de/sgb_4/xml.zip",
+      "http_last_modified": "Thu, 13 Aug 2026 19:55:12 GMT",
+      "xml_sha256": "ec8703c7a8601dc8a2597ee35d7d024b4466848cb83d43ac1f8a137c21b13793",
+      "category": "Dead fines",
+      "flag_path": "sgb_4/0111.md",
+      "flag_reference": "2a. entgegen § 28a Absatz 7 Satz 1 oder 2 oder Absatz 13 Satz 1 oder § 124 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,",
+      "source_paragraph": "§ 111",
+      "target_paragraph": "§ 28a Abs. 7",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "1a.entgegen § 18i Absatz 4 eine Änderung oder Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt, 2.entgegen a)§ 28a Absatz 1 bis 3 oder 9, oderb)§ 28a Absatz 4 Satz 1,jeweils in Verbindung mit einer Rechtsverordnung nach § 28c Nummer 1, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet, 2a.entgegen § ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Meldepflicht",
+        "absaetze": [
+          "1",
+          "1a",
+          "2",
+          "2a",
+          "3",
+          "3a",
+          "3b",
+          "3c",
+          "3d",
+          "3e",
+          "4",
+          "4a",
+          "5",
+          "6",
+          "6a",
+          "7",
+          "8",
+          "9",
+          "9a",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "text_preview": "(1) Der Arbeitgeber oder ein anderer Meldepflichtiger hat der Einzugsstelle für jeden in der Kranken-, Pflege-, Rentenversicherung oder nach dem Recht der Arbeitsförderung kraft Gesetzes Versicherten 1.bei Beginn der versicherungspflichtigen Beschäftigung,2.bei Ende der versicherungspflichtigen Beschäftigung,3.bei Eintritt eines Insolvenzereignisses,4.bei Beginn der Elternzeit,4a.bei Ende der Elte"
+      }
+    },
+    {
+      "slug": "verstromg_3",
+      "statute_title": "Gesetz über die weitere Sicherung des Einsatzes von Gemeinschaftskohle in der Elektrizitätswirtschaft",
+      "source_url": "https://www.gesetze-im-internet.de/verstromg_3/xml.zip",
+      "http_last_modified": "Thu, 10 Apr 2025 20:25:27 GMT",
+      "xml_sha256": "4b9ddf5f676e185e073339c88cd9381b1fe936b329a85df9ee6fb911f58984c7",
+      "category": "Dead fines",
+      "flag_path": "verstromg_3/0013.md",
+      "flag_reference": "6. die Zuschüsse nach § 16 Abs. 2 festzusetzen.",
+      "source_paragraph": "§ 13",
+      "target_paragraph": "§ 16 Abs. 2",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": " § 8 Abs. 3 von den Unternehmen ermittelten Ausgleichsabgabe nachzuprüfen, 4.den Prozentsatz nach § 8 Abs. 3a Satz 3 oder Abs. 4 festzusetzen, 5.(weggefallen) 6.die Zuschüsse nach § 16 Abs. 2 festzusetzen. (2) Die Betreiber von Kraftwerken haben binnen zwei Monaten nach Inkrafttreten des Gesetzes dem Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) schriftlich zu melden, 1.über welche zum Einsatz von Steinkohle geeigneten Kraftwerke ein",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": "-"
+      }
+    },
+    {
+      "slug": "weing_1994",
+      "statute_title": "Weingesetz",
+      "source_url": "https://www.gesetze-im-internet.de/weing_1994/xml.zip",
+      "http_last_modified": "Thu, 28 May 2026 19:55:08 GMT",
+      "xml_sha256": "095fd869e5f63a8a8b99d6d672c2ab98791121212aa91c791bf45cae75179546",
+      "category": "Dead fines",
+      "flag_path": "weing_1994/0057.md",
+      "flag_reference": "1. § 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 6",
+      "source_paragraph": "§ 57",
+      "target_paragraph": "§ 3 Abs. 3",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "(1) Solange noch nicht auf Grund der Ermächtigungen dieses Gesetzes neue Regelungen getroffen worden sind, sind 1.§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 er",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Weinanbaugebiet",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "text_preview": "(1) Für Qualitätsweine, Prädikatsweine, Qualitätslikörweine b.A., Qualitätsperlweine b.A. und Sekte b.A. werden folgende bestimmte Anbaugebiete festgelegt:1.Ahr,2.Baden,3.Franken,4.Hessische Bergstraße,5.Mittelrhein,6.Mosel,7.Nahe,8.Pfalz,9.Rheingau,10.Rheinhessen,11.Saale-Unstrut,12.Sachsen,13.Württemberg.(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsvero"
+      }
+    },
+    {
+      "slug": "energiestv",
+      "statute_title": "Verordnung zur Durchführung des Energiesteuergesetzes",
+      "source_url": "https://www.gesetze-im-internet.de/energiestv/xml.zip",
+      "http_last_modified": "Tue, 06 Oct 2026 19:55:10 GMT",
+      "xml_sha256": "7a3ceb0321cc9d60698f87bb46691bbc5f475528c65dcaf22b8cf312bf21e2f7",
+      "category": "Fines citing a missing provision",
+      "flag_path": "energiestv/0111.md",
+      "flag_reference": "§ 101 Absatz 4 (section repealed)",
+      "source_paragraph": "§ 111",
+      "target_paragraph": "§ 101 Abs. 4",
+      "live_status": "LIVE_CONFIRMED_TARGET_REPEALED",
+      "source_live_snippet": "z 1 oder Satz 3, § 67 Abs. 2 Satz 1 oder Satz 3, § 75 Abs. 2 Satz 1 oder Satz 3, § 79 Abs. 2 Satz 1, § 85 Abs. 2 Satz 1 oder Satz 3, § 100a Absatz 4 Satz 1, auch in Verbindung mit § 101 Absatz 4, oder § 106 Satz 1 eine Aufzeichnung nicht, nicht richtig oder nicht vollständig führt,3.entgegen § 15 Abs. 2 Satz 1, auch in Verbindung mit § 109 Abs. 5 Satz 2, § 19 Abs. 2 Satz 1, auch in Verbindung mit § 22, § 38 Absatz 7 Satz 1, § 38a Absatz 7 Sa",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": true,
+        "titel": "(weggefallen)",
+        "absaetze": [],
+        "text_preview": ""
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0089a.md",
+      "flag_reference": "§ 22a Absatz 1 (section missing)",
+      "source_paragraph": "§ 89a",
+      "target_paragraph": "§ 22a Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": "e Umwelt in den Fällen des § 330a Absatz 1 bis 3,6.Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 und 2 und § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, und nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,7.Straftaten nach § 51 Absatz 1 bis 3 und § 52 Absatz 1, 3, 5 und 6 des Waffengesetzes,8.Straftaten nach § 310 Absatz 1 und 2 und § 328 Absatz 1 und 2,9.die Androhung, eine in den Nummern 1 bis 8",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0129a.md",
+      "flag_reference": "§ 22a Absatz 1 (section missing)",
+      "source_paragraph": "§ 129a",
+      "target_paragraph": "§ 22a Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": " die Umwelt in den Fällen des § 330a Abs. 1 bis 3,4.Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 oder 2, § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, oder nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,5.Straftaten nach § 51 Absatz 1 bis 3 oder § 52 Absatz 1, 3, 5 oder 6 des Waffengesetzes oder6.Straftaten nach § 310 Absatz 1 oder 2 oder § 328 Absatz 1 oder 2zu begehen, oder wer sich an einer s",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    },
+    {
+      "slug": "stgb",
+      "statute_title": "Strafgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/xml.zip",
+      "http_last_modified": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "xml_sha256": "2762d32c5254858eafdaa537d715d36e0cafe2803921b3fa6d39f6ad44d9b6c9",
+      "category": "Fines citing a missing provision",
+      "flag_path": "stgb/0176e.md",
+      "flag_reference": "§ 176 Absatz 3 (paragraph missing (has 1,2))",
+      "source_paragraph": "§ 176e",
+      "target_paragraph": "§ 176 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "(1) Wer einen Inhalt (§ 11 Absatz 3) verbreitet oder der Öffentlichkeit zugänglich macht, der geeignet ist, als Anleitung zu einer in den §§ 176 bis 176d genannten rechtswidrigen Tat zu dienen, und der dazu bestimmt ist, die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begehen, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.(2) Ebenso wird bestraft, wer ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Sexueller Missbrauch von Kindern",
+        "absaetze": [
+          "1",
+          "2"
+        ],
+        "text_preview": "(1) Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer 1.sexuelle Handlungen an einer Person unter vierzehn Jahren (Kind) vornimmt oder an sich von dem Kind vornehmen lässt,2.ein Kind dazu bestimmt, dass es sexuelle Handlungen an einer dritten Person vornimmt oder von einer dritten Person an sich vornehmen lässt,3.ein Kind für eine Tat nach Nummer 1 oder Nummer 2 anbietet oder nachzuwei"
+      }
+    },
+    {
+      "slug": "awg_2013",
+      "statute_title": "Außenwirtschaftsgesetz",
+      "source_url": "https://www.gesetze-im-internet.de/awg_2013/xml.zip",
+      "http_last_modified": "Wed, 06 May 2026 15:54:52 GMT",
+      "xml_sha256": "351949f748baf3b81e39975f4e30573ad1c3ef84108cf1f9c364529517e65833",
+      "category": "Fines citing a missing provision",
+      "flag_path": "awg_2013/0018.md",
+      "flag_reference": "§ 46 Absatz 1 (section missing)",
+      "source_paragraph": "§ 18",
+      "target_paragraph": "§ 46 Abs. 1",
+      "live_status": "LIVE_CONFIRMED_TARGET_MISSING",
+      "source_live_snippet": "annte Güter ausführt,2.entgegen § 9 Absatz 2 Satz 3 dort genannte Güter ausführt,3.ohne Genehmigung nach § 11 Absatz 1 Satz 1 dort genannte Güter verbringt,4.ohne Genehmigung nach § 46 Absatz 1, auch in Verbindung mit § 47 Absatz 1, oder ohne Genehmigung nach § 47 Absatz 2 ein Handels- und Vermittlungsgeschäft vornimmt,5.entgegen § 47 Absatz 3 Satz 3 ein Handels- und Vermittlungsgeschäft vornimmt,6.ohne Genehmigung nach § 49 Absatz 1, § 50 ",
+      "target_live_info": {
+        "exists": false,
+        "is_repealed": null,
+        "titel": null,
+        "absaetze": null,
+        "text_preview": null
+      }
+    }
+  ]
+}

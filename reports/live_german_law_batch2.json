@@ -1,0 +1,696 @@
+{
+  "generated_at_utc": "2026-12-10T08:50:43.754833+00:00",
+  "total_checked": 20,
+  "live_confirmed_count": 9,
+  "confirmed_candidates": [
+    {
+      "slug": "aufenthg_2004",
+      "statute_title": "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet",
+      "source_url": "https://www.gesetze-im-internet.de/aufenthg_2004/xml.zip",
+      "http_last_modified": "Tue, 27 Oct 2026 21:00:43 GMT",
+      "xml_sha256": "10c7246cd575d364e1eea85556a7f468f5a28b2408ca5b7a7007c223182fdb90",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 78",
+      "target_paragraph": "§ 4 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "kann auch für die Zusatzfunktion eines elektronischen Identitätsnachweises genutzt werden. Insoweit sind § 2 Absatz 3 bis 7, 10, 12 und 13, § 4 Absatz 3, § 7 Absatz 3b, 4 und 5, § 10 Absatz 1 bis 5, 6 Satz 1, Absatz 7, 8 Satz 1 und Absatz 9, die §§ 10a, 11 Absatz 1 bis 5 und 7, § 12 Absatz 2 Satz 2, die §§ 18, 18a, 19 Absatz 1, 2 Satz 1 und 2 und Abs",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Erfordernis eines Aufenthaltstitels",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "aufenthg_2004",
+      "statute_title": "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet",
+      "source_url": "https://www.gesetze-im-internet.de/aufenthg_2004/xml.zip",
+      "http_last_modified": "Tue, 27 Oct 2026 21:00:43 GMT",
+      "xml_sha256": "10c7246cd575d364e1eea85556a7f468f5a28b2408ca5b7a7007c223182fdb90",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 78",
+      "target_paragraph": "§ 7 Abs. 3b",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "die Zusatzfunktion eines elektronischen Identitätsnachweises genutzt werden. Insoweit sind § 2 Absatz 3 bis 7, 10, 12 und 13, § 4 Absatz 3, § 7 Absatz 3b, 4 und 5, § 10 Absatz 1 bis 5, 6 Satz 1, Absatz 7, 8 Satz 1 und Absatz 9, die §§ 10a, 11 Absatz 1 bis 5 und 7, § 12 Absatz 2 Satz 2, die §§ 18, 18a, 19 Absatz 1, 2 Satz 1 und 2 und Absatz 3 bis 6, di",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Aufenthaltserlaubnis",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 28r",
+      "target_paragraph": "§ 10 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": ", 2 und 5 abweichende Regelungen treffen. Die Wasserstoffnetzentgeltverordnung vom 23. November 2021 (BGBl. I S. 4955) ist mit Ausnahme von § 10 Absatz 3 und 4 solange auf die Wasserstoff-Kernnetzbetreiber anzuwenden, bis die Bundesnetzagentur durch Festlegung nach § 28o Absatz 3 in Verbindung mit § 29 Absatz 1 anderes bestimmt.(7) Ergibt sich infolge",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Unabhängiger Transportnetzbetreiber",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 69",
+      "target_paragraph": "§ 111 Abs. 5",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "erhandlung sowie für ein Verfahren wegen einer Steuerstraftat oder einer Devisenstraftat nicht verwendet werden; die §§ 93, 97, 105 Abs. 1, § 111 Abs. 5 in Verbindung mit § 105 Abs. 1 sowie § 116 Abs. 1 der Abgabenordnung sind insoweit nicht anzuwenden. Satz 2 gilt nicht für Verfahren wegen einer Steuerstraftat sowie eines damit zusammenhängenden Bes",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Verhältnis zum Gesetz gegen Wettbewerbsbeschränkungen",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 35h Abs. 7",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "ine Gasspeicheranlage, einen Teil einer solchen Anlage oder einen Netzanschluss außer Betrieb nimmt oder stilllegt,4c.ohne Genehmigung nach § 35h Absatz 7 Satz 1 eine Gasspeicheranlage von L-Gas auf H-Gas umstellt oder L-Gas-Speicherkapazitäten reduziert oder5.einer Rechtsverordnung nacha)§ 17 Abs. 3 Satz 1 oder § 27 Satz 5, soweit die Rechtsverordnung",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Verordnungsermächtigung",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "estg",
+      "statute_title": "Einkommensteuergesetz",
+      "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+      "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 82",
+      "target_paragraph": "§ 1a Abs. 4",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "zierten und nach § 3 Nummer 63 oder § 10a und diesem Abschnitt geförderten kapitalgedeckten betrieblichen Altersversorgung nach Maßgabe des § 1a Absatz 4, des § 1b Absatz 5 Satz 1 Nummer 2 und des § 22 Absatz 3 Nummer 1 Buchstabe a des Betriebsrentengesetzes selbst erbringt.2Satz 1 gilt nur, wenn 1.a)vereinbart ist, dass die zugesagten Altersversorgun",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "gwb",
+      "statute_title": "Gesetz gegen Wettbewerbsbeschränkungen",
+      "source_url": "https://www.gesetze-im-internet.de/gwb/xml.zip",
+      "http_last_modified": "Sat, 31 Oct 2026 21:00:14 GMT",
+      "xml_sha256": "c197e700268b91dbe191816de80c48f706e419856015be92454aeae6f29fa4cb",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 187",
+      "target_paragraph": "§ 81 Abs. 3a",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "r die Verschiebung von Vermögen nach dem 9. Juni 2017 erfolgt. War die Tat zu diesem Zeitpunkt noch nicht beendet, gehen die Regelungen des § 81 Absatz 3a bis 3e vor.(6) § 30 Absatz 2b findet nur Anwendung auf Vereinbarungen, die nach dem 9. Juni 2017 und vor dem 31. Dezember 2027 wirksam geworden sind.(7) Für einen Zusammenschluss, für den die Anmeldu",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Bußgeldtatbestände",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "hgb",
+      "statute_title": "Handelsgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/hgb/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:05 GMT",
+      "xml_sha256": "1db4d92cc7dc0a0c2903d0c990f7cf03a6c0928d1b7f71929264bc7bf1720698",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 8b",
+      "target_paragraph": "§ 6 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "ht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise erfüllt wird. Für die Überwachungstätigkeit der Bundesanstalt gelten § 6 Absatz 3 Satz 1 und 3, Absatz 15 und 16, die §§ 13, 18 und 21 des Wertpapierhandelsgesetzes entsprechend.(4) Die Führung des Unternehmensregisters schließt die Erteilung von Ausdrucken sowie die Beglaubigung ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "kagb",
+      "statute_title": "Kapitalanlagegesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/kagb/xml.zip",
+      "http_last_modified": "Mon, 17 Aug 2026 19:55:13 GMT",
+      "xml_sha256": "34e8b51e7eb71d4f0ff91aef63ff57074c0b0d89fa79d1bd6bbe48d060d03ab4",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 4 Abs. 11",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": " gemeinsame Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die entsprechende oder teilweise entsprechende Anwendung von § 4 Absatz 11, § 8 Absatz 2, den §§ 16 bis 23 mit Ausnahme von § 17 Absatz 1 Nummer 2 und 3, sowie den §§ 30 und 31 Absatz 1 und 2 Nummer 13 bis 15 des Gesetzes über elektronische Wertpapiere auf elektronische Ant",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Namensgebung; Fondskategorien",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    }
+  ],
+  "all_checked": [
+    {
+      "slug": "b_rsg_2007",
+      "statute_title": "Börsengesetz",
+      "source_url": "https://www.gesetze-im-internet.de/b_rsg_2007/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:09 GMT",
+      "xml_sha256": "0f04580da25b8e91778e85dc68ad7a75b12fe4fcbda88df80464dfd2979aa7e9",
+      "category": "Dead fines",
+      "source_paragraph": "§ 50",
+      "target_paragraph": "§ 26c Abs. 2",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": " § 6 Absatz 1 Satz 7 zuwiderhandelt,19.entgegen § 6 Absatz 6 Satz 2 eine Veröffentlichung nicht oder nicht rechtzeitig vornimmt,20.entgegen § 26c Absatz 2 Satz 1 kein Market-Making-System einrichtet,21.als Handelsteilnehmer bei der Teilnahme am Börsenhandel einen Algorithmus im Sinne von § 26d Absatz 2 einsetzt, ohne diesen zuvor auf etwaige marktstöre",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Market-Making-Systeme",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "Dead fines",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 49 Abs. 4",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "tz 5, soweit die Rechtsverordnung Verpflichtungen zur Mitteilung, Geheimhaltung, Mitwirkung oder Veröffentlichung enthält,b)§ 29 Absatz 3,c)§ 49 Abs. 4 oder § 50,d)§ 50f Absatz 1,e)§ 111f Nummer 1 bis 3, 5 bis 7, 10 oder Nummer 14 Buchstabe b oderf)§ 111f Nummer 8 Buchstabe a oder Buchstabe b, Nummer 9 oder Nummer 13oder einer vollziehbaren Anordnun",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Anforderungen an Energieanlagen; Verordnungsermächtigung; Festlegungskompetenz",
+        "absaetze": [
+          "1",
+          "2",
+          "2a",
+          "2b",
+          "3",
+          "4",
+          "4a",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "slug": "hgb",
+      "statute_title": "Handelsgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/hgb/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:05 GMT",
+      "xml_sha256": "1db4d92cc7dc0a0c2903d0c990f7cf03a6c0928d1b7f71929264bc7bf1720698",
+      "category": "Dead fines",
+      "source_paragraph": "§ 335",
+      "target_paragraph": "§ 15",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": " Unterrichtung der Bundesanstalt nach Satz 1 gilt § 24b Absatz 2 des Wertpapierhandelsgesetzes entsprechend.(2) Auf das Verfahren sind die §§ 15 bis 19 Absatz 1 und 3, § 40 Abs. 1, § 388 Abs. 1, § 389 Abs. 3, § 390 Abs. 2 bis 6 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "slug": "sgb_3",
+      "statute_title": "Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)",
+      "source_url": "https://www.gesetze-im-internet.de/sgb_3/xml.zip",
+      "http_last_modified": "Thu, 01 Oct 2026 19:55:10 GMT",
+      "xml_sha256": "d2b9c815c462ea1ef24326b859d502a39e916b0f76fe6072a680720c68043a1a",
+      "category": "Dead fines",
+      "source_paragraph": "§ 404",
+      "target_paragraph": "§ 284 Abs. 1",
+      "live_status": "EXTERNAL_STATUTE_REF",
+      "source_live_snippet": "nternehmer beauftragt, von dem sie oder er weiß oder fahrlässig nicht weiß, dass diese oder dieser zur Erfüllung dieses Auftrags 1.entgegen § 284 Absatz 1 oder § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes eine Ausländerin oder einen Ausländer beschäftigt oder2.eine Nachunternehmerin oder einen Nachunternehmer einsetzt oder es zulässt, dass eine ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Arbeitsgenehmigung-EU für Staatsangehörige der neuen EU-Mitgliedstaaten",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "slug": "sgb_4",
+      "statute_title": "Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845)",
+      "source_url": "https://www.gesetze-im-internet.de/sgb_4/xml.zip",
+      "http_last_modified": "Thu, 13 Aug 2026 19:55:12 GMT",
+      "xml_sha256": "ec8703c7a8601dc8a2597ee35d7d024b4466848cb83d43ac1f8a137c21b13793",
+      "category": "Dead fines",
+      "source_paragraph": "§ 111",
+      "target_paragraph": "§ 28a Abs. 7",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": " 1, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet, 2a.entgegen § 28a Absatz 7 Satz 1 oder 2 oder Absatz 13 Satz 1 oder § 124 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, 2b.entgegen § 28a Absatz 10 Satz 1 oder Absatz 11 Satz 1, ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Meldepflicht",
+        "absaetze": [
+          "1",
+          "1a",
+          "2",
+          "2a",
+          "3",
+          "3a",
+          "3b",
+          "3c",
+          "3d",
+          "3e",
+          "4",
+          "4a",
+          "5",
+          "6",
+          "6a",
+          "7",
+          "8",
+          "9",
+          "9a",
+          "10",
+          "11",
+          "12",
+          "13"
+        ]
+      }
+    },
+    {
+      "slug": "aufenthg_2004",
+      "statute_title": "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet",
+      "source_url": "https://www.gesetze-im-internet.de/aufenthg_2004/xml.zip",
+      "http_last_modified": "Tue, 27 Oct 2026 21:00:43 GMT",
+      "xml_sha256": "10c7246cd575d364e1eea85556a7f468f5a28b2408ca5b7a7007c223182fdb90",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 78",
+      "target_paragraph": "§ 4 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "kann auch für die Zusatzfunktion eines elektronischen Identitätsnachweises genutzt werden. Insoweit sind § 2 Absatz 3 bis 7, 10, 12 und 13, § 4 Absatz 3, § 7 Absatz 3b, 4 und 5, § 10 Absatz 1 bis 5, 6 Satz 1, Absatz 7, 8 Satz 1 und Absatz 9, die §§ 10a, 11 Absatz 1 bis 5 und 7, § 12 Absatz 2 Satz 2, die §§ 18, 18a, 19 Absatz 1, 2 Satz 1 und 2 und Abs",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Erfordernis eines Aufenthaltstitels",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "aufenthg_2004",
+      "statute_title": "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet",
+      "source_url": "https://www.gesetze-im-internet.de/aufenthg_2004/xml.zip",
+      "http_last_modified": "Tue, 27 Oct 2026 21:00:43 GMT",
+      "xml_sha256": "10c7246cd575d364e1eea85556a7f468f5a28b2408ca5b7a7007c223182fdb90",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 78",
+      "target_paragraph": "§ 7 Abs. 3b",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "die Zusatzfunktion eines elektronischen Identitätsnachweises genutzt werden. Insoweit sind § 2 Absatz 3 bis 7, 10, 12 und 13, § 4 Absatz 3, § 7 Absatz 3b, 4 und 5, § 10 Absatz 1 bis 5, 6 Satz 1, Absatz 7, 8 Satz 1 und Absatz 9, die §§ 10a, 11 Absatz 1 bis 5 und 7, § 12 Absatz 2 Satz 2, die §§ 18, 18a, 19 Absatz 1, 2 Satz 1 und 2 und Absatz 3 bis 6, di",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Aufenthaltserlaubnis",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 28r",
+      "target_paragraph": "§ 10 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": ", 2 und 5 abweichende Regelungen treffen. Die Wasserstoffnetzentgeltverordnung vom 23. November 2021 (BGBl. I S. 4955) ist mit Ausnahme von § 10 Absatz 3 und 4 solange auf die Wasserstoff-Kernnetzbetreiber anzuwenden, bis die Bundesnetzagentur durch Festlegung nach § 28o Absatz 3 in Verbindung mit § 29 Absatz 1 anderes bestimmt.(7) Ergibt sich infolge",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Unabhängiger Transportnetzbetreiber",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 69",
+      "target_paragraph": "§ 111 Abs. 5",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "erhandlung sowie für ein Verfahren wegen einer Steuerstraftat oder einer Devisenstraftat nicht verwendet werden; die §§ 93, 97, 105 Abs. 1, § 111 Abs. 5 in Verbindung mit § 105 Abs. 1 sowie § 116 Abs. 1 der Abgabenordnung sind insoweit nicht anzuwenden. Satz 2 gilt nicht für Verfahren wegen einer Steuerstraftat sowie eines damit zusammenhängenden Bes",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Verhältnis zum Gesetz gegen Wettbewerbsbeschränkungen",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 35h Abs. 7",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "ine Gasspeicheranlage, einen Teil einer solchen Anlage oder einen Netzanschluss außer Betrieb nimmt oder stilllegt,4c.ohne Genehmigung nach § 35h Absatz 7 Satz 1 eine Gasspeicheranlage von L-Gas auf H-Gas umstellt oder L-Gas-Speicherkapazitäten reduziert oder5.einer Rechtsverordnung nacha)§ 17 Abs. 3 Satz 1 oder § 27 Satz 5, soweit die Rechtsverordnung",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Verordnungsermächtigung",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "enwg_2005",
+      "statute_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+      "source_url": "https://www.gesetze-im-internet.de/enwg_2005/xml.zip",
+      "http_last_modified": "Thu, 03 Dec 2026 20:55:13 GMT",
+      "xml_sha256": "4131a44c8c841975adf5da6695f3b32e43ebb327c55b78a71d55916c71695612",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 119",
+      "target_paragraph": "§ 17f Abs. 5",
+      "live_status": "EXTERNAL_STATUTE_REF",
+      "source_live_snippet": "zentgelte nach § 17 Absatz 1 und § 19 Absatz 2 Satz 15 und Absatz 4 der Stromnetzentgeltverordnung,b)eines Aufschlags auf Netzentgelte nach § 17f Absatz 5 Satz 1 undc)der Umlage nach § 18 Absatz 1 Satz 2 der Verordnung zu abschaltbaren Lastenvorzusehen,3.zur Beschaffung von ab- und zuschaltbaren Lasten auch ohne Einrichtung einer gemeinsamen Internetpl",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Belastungsausgleich",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "slug": "estg",
+      "statute_title": "Einkommensteuergesetz",
+      "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+      "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 32b",
+      "target_paragraph": "§ 2 Abs. 7",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "t der deutschen Einkommensteuer unterlegen haben; dies gilt nur für Fälle der zeitweisen unbeschränkten Steuerpflicht einschließlich der in § 2 Absatz 7 Satz 3 geregelten Fälle; ausgenommen sind Einkünfte, die nach einem sonstigen zwischenstaatlichen Übereinkommen im Sinne der Nummer 4 steuerfrei sind und die nach diesem Übereinkommen nicht unter dem",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Umfang der Besteuerung, Begriffsbestimmungen",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5a",
+          "5b",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "slug": "estg",
+      "statute_title": "Einkommensteuergesetz",
+      "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+      "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 36",
+      "target_paragraph": "§ 2 Abs. 7",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "die Bescheinigung nach § 45a Absatz 2 und 3 vorgelegt wird, die dem Gläubiger der Kapitalerträge ausgestellt worden ist. 5In den Fällen des § 2 Absatz 7 Satz 3 ist auch die durch Steuerabzug im Kalenderjahr des Wechsels von der unbeschränkten zur beschränkten Einkommensteuerpflicht erhobene Einkommensteuer anzurechnen, die auf Einkünfte entfällt, die",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Umfang der Besteuerung, Begriffsbestimmungen",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5a",
+          "5b",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "slug": "estg",
+      "statute_title": "Einkommensteuergesetz",
+      "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+      "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 50",
+      "target_paragraph": "§ 2 Abs. 7",
+      "live_status": "TARGET_EXISTS_IN_LIVE_XML",
+      "source_live_snippet": "flicht im Sinne des § 1 Absatz 2 oder Absatz 3 oder des § 1a nicht vorgelegen haben; § 39 Absatz 7 ist sinngemäß anzuwenden;3.in Fällen des § 2 Absatz 7 Satz 3;4.für Einkünfte aus nichtselbständiger Arbeit im Sinne des § 49 Absatz 1 Nummer 4, a)wenn als Lohnsteuerabzugsmerkmal ein Freibetrag nach § 39a Absatz 4 gebildet worden ist und der im Kalender",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Umfang der Besteuerung, Begriffsbestimmungen",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5a",
+          "5b",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "slug": "estg",
+      "statute_title": "Einkommensteuergesetz",
+      "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+      "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 82",
+      "target_paragraph": "§ 1a Abs. 4",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "zierten und nach § 3 Nummer 63 oder § 10a und diesem Abschnitt geförderten kapitalgedeckten betrieblichen Altersversorgung nach Maßgabe des § 1a Absatz 4, des § 1b Absatz 5 Satz 1 Nummer 2 und des § 22 Absatz 3 Nummer 1 Buchstabe a des Betriebsrentengesetzes selbst erbringt.2Satz 1 gilt nur, wenn 1.a)vereinbart ist, dass die zugesagten Altersversorgun",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "gmbhg",
+      "statute_title": "Gesetz betreffend die Gesellschaften mit beschränkter Haftung",
+      "source_url": "https://www.gesetze-im-internet.de/gmbhg/xml.zip",
+      "http_last_modified": "Wed, 02 Dec 2026 20:55:17 GMT",
+      "xml_sha256": "506385b8e03e170cb4dc10078ebb2a1aba05b37fdb2b8b66c5bffc22f41f1d90",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 52",
+      "target_paragraph": "§ 37 Abs. 4",
+      "live_status": "EXTERNAL_STATUTE_REF",
+      "source_live_snippet": "r als fünf Jahre sein.(3) Werden die Mitglieder des Aufsichtsrats vor der Eintragung der Gesellschaft in das Handelsregister bestellt, gilt § 37 Abs. 4 Nr. 3 und 3a des Aktiengesetzes entsprechend. Die Geschäftsführer haben bei jeder Änderung in den Personen der Aufsichtsratsmitglieder unverzüglich eine Liste der Mitglieder des Aufsichtsrats, aus we",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Beschränkungen der Vertretungsbefugnis",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "gwb",
+      "statute_title": "Gesetz gegen Wettbewerbsbeschränkungen",
+      "source_url": "https://www.gesetze-im-internet.de/gwb/xml.zip",
+      "http_last_modified": "Sat, 31 Oct 2026 21:00:14 GMT",
+      "xml_sha256": "c197e700268b91dbe191816de80c48f706e419856015be92454aeae6f29fa4cb",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 187",
+      "target_paragraph": "§ 81 Abs. 3a",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "r die Verschiebung von Vermögen nach dem 9. Juni 2017 erfolgt. War die Tat zu diesem Zeitpunkt noch nicht beendet, gehen die Regelungen des § 81 Absatz 3a bis 3e vor.(6) § 30 Absatz 2b findet nur Anwendung auf Vereinbarungen, die nach dem 9. Juni 2017 und vor dem 31. Dezember 2027 wirksam geworden sind.(7) Für einen Zusammenschluss, für den die Anmeldu",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Bußgeldtatbestände",
+        "absaetze": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "slug": "hgb",
+      "statute_title": "Handelsgesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/hgb/xml.zip",
+      "http_last_modified": "Wed, 09 Dec 2026 20:55:05 GMT",
+      "xml_sha256": "1db4d92cc7dc0a0c2903d0c990f7cf03a6c0928d1b7f71929264bc7bf1720698",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 8b",
+      "target_paragraph": "§ 6 Abs. 3",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": "ht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise erfüllt wird. Für die Überwachungstätigkeit der Bundesanstalt gelten § 6 Absatz 3 Satz 1 und 3, Absatz 15 und 16, die §§ 13, 18 und 21 des Wertpapierhandelsgesetzes entsprechend.(4) Die Führung des Unternehmensregisters schließt die Erteilung von Ausdrucken sowie die Beglaubigung ",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "slug": "kagb",
+      "statute_title": "Kapitalanlagegesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/kagb/xml.zip",
+      "http_last_modified": "Mon, 17 Aug 2026 19:55:13 GMT",
+      "xml_sha256": "34e8b51e7eb71d4f0ff91aef63ff57074c0b0d89fa79d1bd6bbe48d060d03ab4",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 39",
+      "target_paragraph": "§ 120 Abs. 10",
+      "live_status": "EXTERNAL_STATUTE_REF",
+      "source_live_snippet": "41, 49, 50 bis 63, 65, 72, 73, 78 oder 79 oder auf Grund einer Ordnungswidrigkeit oder auf Grund einer wiederholten Ordnungswidrigkeit nach § 120 Absatz 10 und § 120a Absatz 1 und 2 des Wertpapierhandelsgesetzes eine Geldbuße festgesetzt werden kann,6.die Kapitalverwaltungsgesellschaft nachhaltig gegen die Bestimmungen dieses Gesetzes verstößt,7.die Kap",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Jahresabschluss und Lagebericht; Verordnungsermächtigung",
+        "absaetze": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "slug": "kagb",
+      "statute_title": "Kapitalanlagegesetzbuch",
+      "source_url": "https://www.gesetze-im-internet.de/kagb/xml.zip",
+      "http_last_modified": "Mon, 17 Aug 2026 19:55:13 GMT",
+      "xml_sha256": "34e8b51e7eb71d4f0ff91aef63ff57074c0b0d89fa79d1bd6bbe48d060d03ab4",
+      "category": "References to missing paragraphs",
+      "source_paragraph": "§ 95",
+      "target_paragraph": "§ 4 Abs. 11",
+      "live_status": "LIVE_CONFIRMED_ABSATZ_MISSING",
+      "source_live_snippet": " gemeinsame Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die entsprechende oder teilweise entsprechende Anwendung von § 4 Absatz 11, § 8 Absatz 2, den §§ 16 bis 23 mit Ausnahme von § 17 Absatz 1 Nummer 2 und 3, sowie den §§ 30 und 31 Absatz 1 und 2 Nummer 13 bis 15 des Gesetzes über elektronische Wertpapiere auf elektronische Ant",
+      "target_live_info": {
+        "exists": true,
+        "is_repealed": false,
+        "titel": "Namensgebung; Fondskategorien",
+        "absaetze": [
+          "1",
+          "2"
+        ]
+      }
+    }
+  ]
+}

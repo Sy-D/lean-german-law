@@ -1,0 +1,10 @@
+{
+  "statute": "EStG",
+  "source_url": "https://www.gesetze-im-internet.de/estg/xml.zip",
+  "fetched_at_utc": "2026-12-10T01:24:35.460949+00:00",
+  "http_last_modified": "Wed, 09 Dec 2026 20:55:08 GMT",
+  "zip_sha256": "5e45735a8210efa3e24b658ef248ed03fabd7b25fbb9884512206251d246e7a2",
+  "xml_filename": "BJNR010050934.xml",
+  "xml_sha256": "165b515c624bb6b2088429aeea350b995f6838edd64421fd62bcee02108eb3c6",
+  "norm_count": 293
+}

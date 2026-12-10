@@ -1,0 +1,653 @@
+{
+  "statute": "ErbStG",
+  "elapsed_seconds": 0.045,
+  "total_norms": 54,
+  "active_paragraphs": 44,
+  "repealed_paragraphs": [
+    "25",
+    "38",
+    "39"
+  ],
+  "category_breakdown": {
+    "structural": 7,
+    "definitional_or_legal": 15,
+    "computational": 11,
+    "mixed_computational": 11,
+    "repealed": 3,
+    "procedural": 6,
+    "transitional": 1
+  },
+  "formalizable_share": {
+    "norms": 22,
+    "of_active_paragraphs": 44,
+    "norm_pct": 50.0,
+    "absaetze": 101,
+    "total_paragraph_absaetze": 192,
+    "absatz_pct": 52.6
+  },
+  "citations_total": 455,
+  "citations_internal": 351,
+  "citations_external": 104,
+  "top_external_statutes": [
+    [
+      "Bewertungsgesetzes",
+      43
+    ],
+    [
+      "Abgabenordnung",
+      22
+    ],
+    [
+      "Bürgerlichen Gesetzbuchs",
+      22
+    ],
+    [
+      "Einkommensteuergesetzes",
+      8
+    ],
+    [
+      "Körperschaftsteuergesetzes",
+      6
+    ],
+    [
+      "Umwandlungssteuergesetzes",
+      2
+    ],
+    [
+      "Lebenspartnerschaftsgesetzes",
+      1
+    ]
+  ],
+  "broken_internal_candidates": [
+    {
+      "source": "§ 5",
+      "raw": "§§ 1373",
+      "target_paragraph": "1373",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": "iben von den Vorschriften der §§ 1373 bis 1383 und 1390 des Bürgerlichen Gesetzbuchs ab",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 13a",
+      "raw": "§ 44 des Fünften Buches",
+      "target_paragraph": "44",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": ".die Krankengeld im Sinne des § 44 des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherun",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 13a",
+      "raw": "§ 151 Absatz 3",
+      "target_paragraph": "151",
+      "target_absatz": "3",
+      "external_statute": null,
+      "snippet": "rtungsgesetzes zuständig ist. § 151 Absatz 3 und die §§ 152 bis 156 des Bewertungsgesetzes sin",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 13a",
+      "raw": "§ 151 Absatz 3",
+      "target_paragraph": "151",
+      "target_absatz": "3",
+      "external_statute": null,
+      "snippet": "rbschaftsteuer zuständig ist. § 151 Absatz 3 und die §§ 152 bis 156 des Bewertungsgesetzes sin",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 13b",
+      "raw": "§§ 95",
+      "target_paragraph": "95",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": "nländisches Betriebsvermögen (§§ 95 bis 97 Absatz 1 Satz 1 des Bewertungsgesetzes) be",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 13b",
+      "raw": "§ 13 Absatz 7",
+      "target_paragraph": "13",
+      "target_absatz": "7",
+      "external_statute": null,
+      "snippet": "h Gesellschaften im Sinne des § 13 Absatz 7, des § 15 Absatz 1 Satz 1 Nummer 2 oder des § 18 ",
+      "reason": "missing_absatz",
+      "available_absaetze": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "source": "§ 13b",
+      "raw": "§ 151 Absatz 3",
+      "target_paragraph": "151",
+      "target_absatz": "3",
+      "external_statute": null,
+      "snippet": "mer 3 des Bewertungsgesetzes. § 151 Absatz 3 und die §§ 152 bis 156 des Bewertungsgesetzes sin",
+      "reason": "missing_paragraph"
+    },
+    {
+      "source": "§ 37",
+      "raw": "§ 13a Absatz 1a",
+      "target_paragraph": "13a",
+      "target_absatz": "1a",
+      "external_statute": null,
+      "snippet": "0 000 Deutsche Mark tritt.(6) § 13a Absatz 1a und § 13b Absatz 2 und 2a in der Fassung des Arti",
+      "reason": "missing_absatz",
+      "available_absaetze": [
+        "1",
+        "10",
+        "11",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "9a"
+      ]
+    }
+  ],
+  "repealed_reference_candidates": [
+    {
+      "source": "Inhaltsübersicht",
+      "raw": "§ 25",
+      "target_paragraph": "25",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": "en Fällen des § 1 Abs. 1 Nr. 4§ 25(weggefallen)§ 26Ermäßigung der Steuer bei Aufhebu",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "Inhaltsübersicht",
+      "raw": "§ 38",
+      "target_paragraph": "38",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": "llung der Einheit Deutschlands§ 38(weggefallen)§ 39(weggefallen)",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "Inhaltsübersicht",
+      "raw": "§ 39",
+      "target_paragraph": "39",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": " Deutschlands§ 38(weggefallen)§ 39(weggefallen)",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "§ 9",
+      "raw": "§ 25 Abs. 1",
+      "target_paragraph": "25",
+      "target_absatz": "1",
+      "external_statute": null,
+      "snippet": "setzung der Versteuerung nach § 25 Abs. 1 Buchstabe a gilt die Steuer für den Erwerb des be",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "§ 37",
+      "raw": "§ 25",
+      "target_paragraph": "25",
+      "target_absatz": null,
+      "external_statute": null,
+      "snippet": "rt worden sind, ist weiterhin § 25 in der Fassung des Gesetzes vom 17. April 1974 (B",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "§ 37",
+      "raw": "§ 25 Abs. 1",
+      "target_paragraph": "25",
+      "target_absatz": "1",
+      "external_statute": null,
+      "snippet": "setzung der Versteuerung nach § 25 Abs. 1 Buchstabe a erst nach dem 30. August 1980 entstan",
+      "reason": "cites_repealed_paragraph"
+    },
+    {
+      "source": "§ 37",
+      "raw": "§ 25 Abs. 1 Satz 3",
+      "target_paragraph": "25",
+      "target_absatz": "1",
+      "external_statute": null,
+      "snippet": "rt worden sind, ist weiterhin § 25 Abs. 1 Satz 3 und Abs. 2 in der Fassung der Bekanntmachung vom ",
+      "reason": "cites_repealed_paragraph"
+    }
+  ],
+  "norms": [
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "Inhaltsübersicht",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 1943,
+      "has_table": true
+    },
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 1",
+      "titel": "Steuerpflichtige Vorgänge",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 717,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 2",
+      "titel": "Persönliche Steuerpflicht",
+      "category": "definitional_or_legal",
+      "absatz_count": 3,
+      "char_count": 2663,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 2a",
+      "titel": "Rechtsfähige Personengesellschaft",
+      "category": "definitional_or_legal",
+      "absatz_count": 1,
+      "char_count": 438,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 3",
+      "titel": "Erwerb von Todes wegen",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 3281,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 4",
+      "titel": "Fortgesetzte Gütergemeinschaft",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 496,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 5",
+      "titel": "Zugewinngemeinschaft",
+      "category": "definitional_or_legal",
+      "absatz_count": 3,
+      "char_count": 2414,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 6",
+      "titel": "Vor- und Nacherbschaft",
+      "category": "computational",
+      "absatz_count": 4,
+      "char_count": 1172,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 7",
+      "titel": "Schenkungen unter Lebenden",
+      "category": "definitional_or_legal",
+      "absatz_count": 9,
+      "char_count": 5349,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 8",
+      "titel": "Zweckzuwendungen",
+      "category": "definitional_or_legal",
+      "absatz_count": 1,
+      "char_count": 325,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 9",
+      "titel": "Entstehung der Steuer",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 2203,
+      "has_table": false
+    },
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 10",
+      "titel": "Steuerpflichtiger Erwerb",
+      "category": "computational",
+      "absatz_count": 12,
+      "char_count": 7672,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 11",
+      "titel": "Bewertungsstichtag",
+      "category": "definitional_or_legal",
+      "absatz_count": 1,
+      "char_count": 131,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 12",
+      "titel": "Bewertung",
+      "category": "definitional_or_legal",
+      "absatz_count": 7,
+      "char_count": 1598,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 13",
+      "titel": "Steuerbefreiungen",
+      "category": "computational",
+      "absatz_count": 3,
+      "char_count": 17311,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 13a",
+      "titel": "Steuerbefreiung für Betriebsvermögen, Betriebe der Land- und Forstwirtschaft und Anteile an Kapitalgesellschaften",
+      "category": "computational",
+      "absatz_count": 12,
+      "char_count": 17622,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 13b",
+      "titel": "Begünstigtes Vermögen",
+      "category": "mixed_computational",
+      "absatz_count": 10,
+      "char_count": 17696,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 13c",
+      "titel": "Verschonungsabschlag bei Großerwerben von begünstigtem Vermögen",
+      "category": "mixed_computational",
+      "absatz_count": 3,
+      "char_count": 1672,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 13d",
+      "titel": "Steuerbefreiung für zu Wohnzwecken vermietete Grundstücke",
+      "category": "mixed_computational",
+      "absatz_count": 4,
+      "char_count": 1776,
+      "has_table": false
+    },
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 14",
+      "titel": "Berücksichtigung früherer Erwerbe",
+      "category": "mixed_computational",
+      "absatz_count": 3,
+      "char_count": 1751,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 15",
+      "titel": "Steuerklassen",
+      "category": "computational",
+      "absatz_count": 5,
+      "char_count": 2634,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 16",
+      "titel": "Freibeträge",
+      "category": "computational",
+      "absatz_count": 2,
+      "char_count": 1223,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 17",
+      "titel": "Besonderer Versorgungsfreibetrag",
+      "category": "computational",
+      "absatz_count": 3,
+      "char_count": 2130,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 18",
+      "titel": "Mitgliederbeiträge",
+      "category": "mixed_computational",
+      "absatz_count": 1,
+      "char_count": 299,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 19",
+      "titel": "Steuersätze",
+      "category": "computational",
+      "absatz_count": 3,
+      "char_count": 941,
+      "has_table": true
+    },
+    {
+      "enbez": "§ 19a",
+      "titel": "Tarifbegrenzung beim Erwerb von Betriebsvermögen, von Betrieben der Land- und Forstwirtschaft und von Anteilen an Kapitalgesellschaften",
+      "category": "computational",
+      "absatz_count": 5,
+      "char_count": 2415,
+      "has_table": false
+    },
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 20",
+      "titel": "Steuerschuldner",
+      "category": "mixed_computational",
+      "absatz_count": 7,
+      "char_count": 2136,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 21",
+      "titel": "Anrechnung ausländischer Erbschaftsteuer",
+      "category": "definitional_or_legal",
+      "absatz_count": 4,
+      "char_count": 2373,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 22",
+      "titel": "Kleinbetragsgrenze",
+      "category": "mixed_computational",
+      "absatz_count": 1,
+      "char_count": 163,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 23",
+      "titel": "Besteuerung von Renten, Nutzungen und Leistungen",
+      "category": "mixed_computational",
+      "absatz_count": 2,
+      "char_count": 858,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 24",
+      "titel": "Verrentung der Steuerschuld in den Fällen des § 1 Abs. 1 Nr. 4",
+      "category": "mixed_computational",
+      "absatz_count": 1,
+      "char_count": 296,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 25",
+      "titel": "(weggefallen)",
+      "category": "repealed",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 26",
+      "titel": "Ermäßigung der Steuer bei Aufhebung einer Familienstiftung oder Auflösung eines Vereins",
+      "category": "mixed_computational",
+      "absatz_count": 1,
+      "char_count": 395,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 27",
+      "titel": "Mehrfacher Erwerb desselben Vermögens",
+      "category": "computational",
+      "absatz_count": 3,
+      "char_count": 1295,
+      "has_table": true
+    },
+    {
+      "enbez": "§ 28",
+      "titel": "Stundung",
+      "category": "definitional_or_legal",
+      "absatz_count": 3,
+      "char_count": 2893,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 28a",
+      "titel": "Verschonungsbedarfsprüfung",
+      "category": "computational",
+      "absatz_count": 8,
+      "char_count": 6164,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 29",
+      "titel": "Erlöschen der Steuer in besonderen Fällen",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 2001,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 30",
+      "titel": "Anzeige des Erwerbs",
+      "category": "procedural",
+      "absatz_count": 5,
+      "char_count": 2362,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 31",
+      "titel": "Steuererklärung",
+      "category": "procedural",
+      "absatz_count": 7,
+      "char_count": 1938,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 32",
+      "titel": "Bekanntgabe des Steuerbescheides an Vertreter",
+      "category": "definitional_or_legal",
+      "absatz_count": 2,
+      "char_count": 459,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 33",
+      "titel": "Anzeigepflicht der Vermögensverwahrer, Vermögensverwalter und Versicherungsunternehmen",
+      "category": "procedural",
+      "absatz_count": 4,
+      "char_count": 1378,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 34",
+      "titel": "Anzeigepflicht der Gerichte, Behörden, Beamten und Notare",
+      "category": "procedural",
+      "absatz_count": 2,
+      "char_count": 891,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 35",
+      "titel": "Örtliche Zuständigkeit",
+      "category": "procedural",
+      "absatz_count": 5,
+      "char_count": 1827,
+      "has_table": false
+    },
+    {
+      "enbez": "",
+      "titel": "",
+      "category": "structural",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 36",
+      "titel": "Ermächtigungen",
+      "category": "procedural",
+      "absatz_count": 2,
+      "char_count": 1857,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 37",
+      "titel": "Anwendung des Gesetzes",
+      "category": "transitional",
+      "absatz_count": 22,
+      "char_count": 8550,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 37a",
+      "titel": "Sondervorschriften aus Anlass der Herstellung der Einheit Deutschlands",
+      "category": "mixed_computational",
+      "absatz_count": 8,
+      "char_count": 2031,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 38",
+      "titel": "(weggefallen)",
+      "category": "repealed",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    },
+    {
+      "enbez": "§ 39",
+      "titel": "(weggefallen)",
+      "category": "repealed",
+      "absatz_count": 0,
+      "char_count": 0,
+      "has_table": false
+    }
+  ]
+}

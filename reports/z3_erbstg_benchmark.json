@@ -1,0 +1,120 @@
+{
+  "total_elapsed_ms": 421.67,
+  "clean_statute_z3_checks": {
+    "section_19_cl1": {
+      "status": "UNSAT_VERIFIED",
+      "elapsed_ms": 6.86
+    },
+    "section_19_cl2": {
+      "status": "UNSAT_VERIFIED",
+      "elapsed_ms": 4.61
+    },
+    "section_19_cl3": {
+      "status": "UNSAT_VERIFIED",
+      "elapsed_ms": 2.56
+    },
+    "section_13c_regel85": {
+      "status": "UNSAT_VERIFIED",
+      "elapsed_ms": 1.09
+    },
+    "section_13c_option100": {
+      "status": "SAT_WITNESS_FOUND",
+      "elapsed_ms": 1.1,
+      "witness_w_euro": 89999999,
+      "pct_w": 15,
+      "pct_w_plus_1": 0,
+      "drop_pct_points": 15
+    }
+  },
+  "differential_oracle_vs_lexifina_deglobal": {
+    "erbstg19_lean_vs_lexifina": {
+      "total_cases": 1200,
+      "mismatches": 0,
+      "agreement_pct": 100.0
+    },
+    "estg32a_lean_vs_decimal": {
+      "total_cases": 500,
+      "mismatches": 0,
+      "agreement_pct": 100.0
+    },
+    "elapsed_ms": 375.98
+  },
+  "seeded_fault_benchmark": {
+    "total_faults": 8,
+    "detected": 8,
+    "recall_pct": 100.0,
+    "tests": [
+      {
+        "id": "F1_omitted_haerteausgleich_cl1",
+        "detected": true,
+        "detail": {
+          "status": "SAT_WITNESS_FOUND",
+          "elapsed_ms": 4.96,
+          "witness_b_euro": 75000,
+          "tax_b_cent": 525000,
+          "tax_b_plus_100_cent": 826100,
+          "delta_cent": 301100
+        }
+      },
+      {
+        "id": "F2_omitted_haerteausgleich_cl3",
+        "detected": true,
+        "detail": {
+          "status": "SAT_WITNESS_FOUND",
+          "elapsed_ms": 3.02,
+          "witness_b_euro": 6000000,
+          "tax_b_cent": 180000000,
+          "tax_b_plus_100_cent": 300005000,
+          "delta_cent": 120005000
+        }
+      },
+      {
+        "id": "F3_wrong_cap_threshold_25_vs_30",
+        "detected": true,
+        "detail": {
+          "witness_b": 29899900
+        }
+      },
+      {
+        "id": "F4_shifted_bracket_599900",
+        "detected": true,
+        "detail": {
+          "witness_b": 677400
+        }
+      },
+      {
+        "id": "F5_wrong_class2_rate_36",
+        "detected": true,
+        "detail": {
+          "witness_b": 14857100
+        }
+      },
+      {
+        "id": "F6_impossible_age_bracket",
+        "detected": true,
+        "detail": {
+          "status": "unsat"
+        }
+      },
+      {
+        "id": "F7_real_13c_option_90m_cliff",
+        "detected": true,
+        "detail": {
+          "status": "SAT_WITNESS_FOUND",
+          "elapsed_ms": 1.45,
+          "witness_w_euro": 89999999,
+          "pct_w": 15,
+          "pct_w_plus_1": 0,
+          "drop_pct_points": 15
+        }
+      },
+      {
+        "id": "F8_mutated_regel85_cutoff_80m",
+        "detected": true,
+        "detail": {
+          "witness_w": 79999999
+        }
+      }
+    ]
+  }
+}

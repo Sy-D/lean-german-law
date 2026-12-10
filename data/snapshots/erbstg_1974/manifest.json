@@ -1,0 +1,18 @@
+{
+  "statute": "ErbStG",
+  "slug": "erbstg_1974",
+  "source_url": "https://www.gesetze-im-internet.de/erbstg_1974/xml.zip",
+  "fetched_at_utc": "2026-12-10T01:03:35.439088+00:00",
+  "http_last_modified": "Mon, 10 Aug 2026 20:00:12 GMT",
+  "http_etag": "\"96ea-658b6cd4f855a\"",
+  "zip_bytes": 38634,
+  "zip_sha256": "c8b12e8edb5b8693d93a434fc52894e9bdd29491d06081c1113faa6a11176651",
+  "xml_filename": "BJNR109330974.xml",
+  "xml_bytes": 189051,
+  "xml_sha256": "0be82e8e1b128bfb91f002b18612b7e7d1fd7eddf96908b6afb0cc0d1a7f1794",
+  "norm_count": 54,
+  "paragraph_count": 47,
+  "total_absaetze": 192,
+  "total_text_chars": 137739,
+  "elapsed_seconds": 0.353
+}
