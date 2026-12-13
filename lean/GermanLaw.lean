@@ -6,5 +6,6 @@ import GermanLaw.NormGraph.DeadFine
 import GermanLaw.NormGraph.AWaffVGenerated
 import GermanLaw.GKG.Section34AndAnlage2
 import GermanLaw.RVG.Section13AndAnlage2
+import GermanLaw.GNotKG.Section34AndAnlage2
 import GermanLaw.EnWG.Section95Amendment
 import GermanLaw.ErbStG.AxiomCheck
