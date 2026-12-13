@@ -1,0 +1,175 @@
+{
+  "xml_filename": "BJNR078800004.xml",
+  "xml_sha256": "be5571d1735031133f154071b08a77ccdb89f3e047330ed057a494dfd128f5d1",
+  "row_count": 42,
+  "anlage2_rows": [
+    {
+      "gegenstandswert_bis_euro": 500,
+      "gebuehr_cent": 5150
+    },
+    {
+      "gegenstandswert_bis_euro": 1000,
+      "gebuehr_cent": 9300
+    },
+    {
+      "gegenstandswert_bis_euro": 1500,
+      "gebuehr_cent": 13450
+    },
+    {
+      "gegenstandswert_bis_euro": 2000,
+      "gebuehr_cent": 17600
+    },
+    {
+      "gegenstandswert_bis_euro": 3000,
+      "gebuehr_cent": 23550
+    },
+    {
+      "gegenstandswert_bis_euro": 4000,
+      "gebuehr_cent": 29500
+    },
+    {
+      "gegenstandswert_bis_euro": 5000,
+      "gebuehr_cent": 35450
+    },
+    {
+      "gegenstandswert_bis_euro": 6000,
+      "gebuehr_cent": 41400
+    },
+    {
+      "gegenstandswert_bis_euro": 7000,
+      "gebuehr_cent": 47350
+    },
+    {
+      "gegenstandswert_bis_euro": 8000,
+      "gebuehr_cent": 53300
+    },
+    {
+      "gegenstandswert_bis_euro": 9000,
+      "gebuehr_cent": 59250
+    },
+    {
+      "gegenstandswert_bis_euro": 10000,
+      "gebuehr_cent": 65200
+    },
+    {
+      "gegenstandswert_bis_euro": 13000,
+      "gebuehr_cent": 70700
+    },
+    {
+      "gegenstandswert_bis_euro": 16000,
+      "gebuehr_cent": 76200
+    },
+    {
+      "gegenstandswert_bis_euro": 19000,
+      "gebuehr_cent": 81700
+    },
+    {
+      "gegenstandswert_bis_euro": 22000,
+      "gebuehr_cent": 87200
+    },
+    {
+      "gegenstandswert_bis_euro": 25000,
+      "gebuehr_cent": 92700
+    },
+    {
+      "gegenstandswert_bis_euro": 30000,
+      "gebuehr_cent": 101300
+    },
+    {
+      "gegenstandswert_bis_euro": 35000,
+      "gebuehr_cent": 109900
+    },
+    {
+      "gegenstandswert_bis_euro": 40000,
+      "gebuehr_cent": 118500
+    },
+    {
+      "gegenstandswert_bis_euro": 45000,
+      "gebuehr_cent": 127100
+    },
+    {
+      "gegenstandswert_bis_euro": 50000,
+      "gebuehr_cent": 135700
+    },
+    {
+      "gegenstandswert_bis_euro": 65000,
+      "gebuehr_cent": 145650
+    },
+    {
+      "gegenstandswert_bis_euro": 80000,
+      "gebuehr_cent": 155600
+    },
+    {
+      "gegenstandswert_bis_euro": 95000,
+      "gebuehr_cent": 165550
+    },
+    {
+      "gegenstandswert_bis_euro": 110000,
+      "gebuehr_cent": 175500
+    },
+    {
+      "gegenstandswert_bis_euro": 125000,
+      "gebuehr_cent": 185450
+    },
+    {
+      "gegenstandswert_bis_euro": 140000,
+      "gebuehr_cent": 195400
+    },
+    {
+      "gegenstandswert_bis_euro": 155000,
+      "gebuehr_cent": 205350
+    },
+    {
+      "gegenstandswert_bis_euro": 170000,
+      "gebuehr_cent": 215300
+    },
+    {
+      "gegenstandswert_bis_euro": 185000,
+      "gebuehr_cent": 225250
+    },
+    {
+      "gegenstandswert_bis_euro": 200000,
+      "gebuehr_cent": 235200
+    },
+    {
+      "gegenstandswert_bis_euro": 230000,
+      "gebuehr_cent": 249200
+    },
+    {
+      "gegenstandswert_bis_euro": 260000,
+      "gebuehr_cent": 263200
+    },
+    {
+      "gegenstandswert_bis_euro": 290000,
+      "gebuehr_cent": 277200
+    },
+    {
+      "gegenstandswert_bis_euro": 320000,
+      "gebuehr_cent": 291200
+    },
+    {
+      "gegenstandswert_bis_euro": 350000,
+      "gebuehr_cent": 305200
+    },
+    {
+      "gegenstandswert_bis_euro": 380000,
+      "gebuehr_cent": 319200
+    },
+    {
+      "gegenstandswert_bis_euro": 410000,
+      "gebuehr_cent": 333200
+    },
+    {
+      "gegenstandswert_bis_euro": 440000,
+      "gebuehr_cent": 347200
+    },
+    {
+      "gegenstandswert_bis_euro": 470000,
+      "gebuehr_cent": 361200
+    },
+    {
+      "gegenstandswert_bis_euro": 500000,
+      "gebuehr_cent": 375200
+    }
+  ]
+}

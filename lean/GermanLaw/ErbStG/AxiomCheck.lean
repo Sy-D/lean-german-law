@@ -3,6 +3,7 @@ import GermanLaw.EStG.Section32a
 import GermanLaw.NormGraph.DeadFine
 import GermanLaw.NormGraph.AWaffVGenerated
 import GermanLaw.GKG.Section34AndAnlage2
+import GermanLaw.RVG.Section13AndAnlage2
 import GermanLaw.EnWG.Section95Amendment
 
 #print axioms GermanLaw.ErbStG.cliff_without_haerteausgleich
@@ -27,5 +28,9 @@ import GermanLaw.EnWG.Section95Amendment
 #print axioms GermanLaw.GKG.cent_boundary_500_01
 #print axioms GermanLaw.GKG.gebuehrParagraph34Cent_mono
 #print axioms GermanLaw.GKG.sec34_equals_anlage2_for_all_50m_cents
+#print axioms GermanLaw.RVG.rvg_anlage2_row_count
+#print axioms GermanLaw.RVG.rvg_cent_boundary_500_01
+#print axioms GermanLaw.RVG.gebuehrParagraph13Cent_mono
+#print axioms GermanLaw.RVG.rvg_sec13_equals_anlage2_for_all_50m_cents
 #print axioms GermanLaw.EnWG.sec5f_inspection_lost_express_cap
 #print axioms GermanLaw.EnWG.sec5d_reporting_bsig_dual_tier_overlap
